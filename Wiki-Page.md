@@ -1,0 +1,1 @@
+# Make sure you secure your wiki pages
